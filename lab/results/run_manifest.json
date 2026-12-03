@@ -1,0 +1,9 @@
+{
+  "run_id": "run-001",
+  "table_name": "logix.policy_chunks",
+  "snapshot_id": 1001,
+  "model_id": "Qwen3-Embedding-0.6B-LocalZeroKey",
+  "dimension": 64,
+  "prompt_version": "ops-assistant-v2.3",
+  "index_version": "cosine-mrl64-v1"
+}
