@@ -9,7 +9,7 @@
 - **MSSV:** 2A202603621
 - **Lớp/nhóm:** K5 – L3/L4 – Track 2
 - **Repo bài nộp:** https://github.com/donam02zx/K5-L3L4-Track2-DAY19-DoPhuongNam-2A202603621-Lakehouse-AI-Data
-- **Commit nền hiện tại:** `928a42e5b4e957af73319e24a3b80dc112491c88`. **SHA commit cuối dùng để nộp:** cập nhật sau khi commit bản báo cáo và các thay đổi cuối cùng.
+- **Commit được nộp:** `a540f6ad6fd9131454968b3bd50d704eee4e7a24` (code, log, manifest và báo cáo). Commit kế tiếp chỉ điền SHA này vào báo cáo.
 - **Hệ điều hành:** Windows 11
 - **Môi trường Python:** Python 3.12.10, chạy trong virtual environment `.venv`
 - **Dependencies:** NumPy 2.0.2, pytest 8.4.2
